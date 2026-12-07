@@ -1290,12 +1290,108 @@ footer,
     box-shadow: var(--shadow-md);
 }
 
-/* News and Promotions Section */
+/* Tin tức và Khuyến mãi - layout xen kẽ (ảnh trái/phải) */
 .news-promo-section {
-    padding: 80px 20px;
+    padding: 60px 0 80px;
     max-width: 1200px;
     margin: 0 auto;
 }
+
+.news-promo-block {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin-bottom: 40px;
+    background: var(--color-bg-card);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.news-promo-block:last-child {
+    margin-bottom: 0;
+}
+
+.news-promo-block-reverse {
+    flex-direction: row-reverse;
+}
+
+.news-promo-image-wrap {
+    flex: 0 0 50%;
+    min-height: 280px;
+    background: var(--color-border);
+}
+
+.news-promo-img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.news-promo-content {
+    flex: 1;
+    padding: 40px 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.news-promo-section .news-promo-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 0 0 16px 0;
+    text-align: left;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.news-promo-desc {
+    color: var(--color-text-muted);
+    margin: 0 0 24px 0;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+.news-promo-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: var(--color-primary-dark);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: var(--radius);
+    transition: background 0.25s, transform 0.2s;
+    align-self: flex-start;
+}
+
+.news-promo-btn:hover {
+    background: var(--color-primary);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .news-promo-block,
+    .news-promo-block-reverse {
+        flex-direction: column;
+    }
+    .news-promo-image-wrap {
+        flex: none;
+        min-height: 200px;
+    }
+    .news-promo-img {
+        min-height: 200px;
+    }
+    .news-promo-content {
+        padding: 28px 24px;
+    }
+}
+
+/* News and Promotions Section (legacy grid) */
+.news-promo-subtitle {
 
 .news-promo-subtitle {
     text-align: center;
